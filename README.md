@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Vasilis Markopoulos 👋
 ### Quality Engineer | Chaos Engineering Specialist | DevSecOps
 
 I specialize in **Resilience Engineering** and **Automated Quality**. My goal is not just to find bugs, but to design systems that can survive failure. I bridge the gap between traditional QA and modern Site Reliability Engineering (SRE).
