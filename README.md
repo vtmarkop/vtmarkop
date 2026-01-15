@@ -9,7 +9,7 @@ I specialize in **Resilience Engineering** and **Automated Quality**. My goal is
 
 I have built a "Trinity of Quality" portfolio demonstrating expertise in Chaos, Automation, and DevOps.
 
-### 1. [🧪 Resilience Lab (Chaos Engineering)](https://github.com/YOUR_USERNAME/resilience-lab-k8s)
+### 1. [🧪 Resilience Lab (Chaos Engineering)](https://github.com/vtmarkop/resilience-lab-k8s)
 > *Microservices, Kubernetes, Chaos Mesh, Python*
 >
 > A "Shift-Right" experiment validating system recovery under stress.
@@ -17,7 +17,7 @@ I have built a "Trinity of Quality" portfolio demonstrating expertise in Chaos, 
 > * **The Chaos:** Injected **Network Latency (200ms)** and Pod Failures using **Chaos Mesh**.
 > * **The Result:** Proven degradation handling without total service outage.
 
-### 2. [🛒 Shop E2E Suite (Modern Automation)](https://github.com/YOUR_USERNAME/shop-e2e-suite)
+### 2. [🛒 Shop E2E Suite (Modern Automation)](https://github.com/vtmarkop/shop-e2e-suite)
 > *Playwright, TypeScript, Page Object Model, GitHub Actions*
 >
 > A scalable, self-healing test automation framework.
@@ -25,7 +25,7 @@ I have built a "Trinity of Quality" portfolio demonstrating expertise in Chaos, 
 > * **Reliability:** Features auto-retries, trace recording, and video capture on failure.
 > * **CI/CD:** Fully integrated pipeline that runs tests on every Pull Request.
 
-### 3. [♾️ DevSecOps & Observability Suite](https://github.com/YOUR_USERNAME/cicd-ops-suite)
+### 3. [♾️ DevSecOps & Observability Suite](https://github.com/vtmarkop/cicd-ops-suite)
 > *Docker, Prometheus, Grafana, Trivy, GitHub Actions*
 >
 > A "Shift-Left" pipeline integrating security and monitoring.
